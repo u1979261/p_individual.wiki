@@ -1,0 +1,10 @@
+En aquest treball hem après a fer servir el motor gràfic Phaser.io, per recrear el Memory Game. També hem utilitzat Vue.js per poder elaborar els diferents menús del joc i emmagatzematge de dades.
+
+El joc té 2 modes de joc, en el primer mode, el jugador pot seleccionar el nivell de dificultat i el nombre de cartes al que es vol enfrontar, com més difícil és el nivell, menys temps es mostren les cartes al principi i més punts perds a l'hora d'errar la parella de cartes correcta. El segon mode de joc, és un mode arcade amb un total de 30 nivells. El jugador pot seleccionar a quin nivell vol començar des de les opcions o bé no modificar-ho i començar des del nivell 1. Contra més alt és el nivell menys temps es mostren les cartes al principi, més punts perds a l'hora d'errar la parella de cartes correcta i més cartes hi haurà.
+
+El jugador pot veure el seu ranking de puntuacions en ambdós modes.
+Per poder guardar la partida en el mode 1 has de tocar la tecla S.(Guardar/Llistar partida realitzat només al mode 1).
+
+Pel que fa a les parts rellevants del treball podria comentar que he utilitzat el localStorage per anar guardant la informació del mode arcade i normal, per poder després mostrar-la en el rànquing de puntuacions del seu respectiu mode. Per mostrar-les, simplement ordeno l'array de més gran a més petit i agafo els 5 primers de la llista, per més tard mostrar-los en Ranking1/2.html. Pel que fa a la part del joc m'he basat en el codi vist a classe. Amb relació al CSS, he reutilitzat codi que havia fet en anterior practiques modificant petites coses per tal que quedes visualment agradables.
+
+En conclusió, el treball crec que ha sortit bé, però al llarg de la realització del treball, m'he hagut d'enfrontar a alguns problemes amb el localStorage i sobretot guardar i carregar partida que al final no he sabut com realitzar la part de carregar de nou una partida, ja que no sabia elaborar un mètode que em permetis guardar si la carta estava girada o no.
